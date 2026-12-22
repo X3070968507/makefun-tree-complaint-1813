@@ -1,8 +1,9 @@
 """One line spoken by the Christmas tree itself on Christmas morning."""
 
 LINE = (
-    "I have held your ornaments, lights and star all night while you slept, "
-    "and now the kids are awake at 6 a.m. tearing paper under my branches."
+    "Since December 1st I have held your crooked star, forty baubles and "
+    "the cat on an empty water bowl, and now at 6 a.m. you expect me to "
+    "sparkle while the kids bury my skirt in wrapping paper."
 )
 
 
